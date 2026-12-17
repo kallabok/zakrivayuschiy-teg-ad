@@ -1,18 +1,254 @@
 <!DOCTYPE html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Закрывающий тег</title>
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/globals.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/animations.css" />
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32">
+    <link rel="icon" href="./svg/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png">
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./styles/variables.css">
+    <link rel="stylesheet" href="./styles/globals.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/animations.css">
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-block">
+      <svg class="header__logo" aria-hidden="true" focusable="false">
+        <use href="./svg/sprite.svg#logo"></use>
+      </svg>
+      <h1 class="header__title">&lt;Закрывающий тег&gt;</h1>
+      <button class="header__save-button button" type="button">
+        <svg class="button__icon" aria-hidden="true" focusable="false">
+          <use href="./svg/sprite.svg#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </header>
+    <main class="main">
+      <article class="card content-block">
+        <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image card__image_mood_curiosity" src="./images/stage-start.png" alt="Ночная дорога с фонарями под луной в пиксельной графике" width="768" height="768" loading="lazy">
+          <span class="card__label" aria-hidden="true">Любопытство</span>
+        </div>
+        <div class="card__content">
+          <p class="card__text">Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.</p>
+          <p class="card__text">Помню, как непривычно было открывать редактор кода и командную строку. Было интересно и немного страшно, но любопытство оказалось сильнее.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Отметить этап как важный">
+            <svg class="like-icon" viewBox="0 0 57 54" aria-hidden="true" focusable="false">
+              <g class="heart">
+                <path class="main-body" fill="transparent" d="M15 15h9v3h-9zM33 15h9v3h-9zM12 18h15v3h-15zM30 18h15v3h-15zM12 21h33v3h-33zM12 24h15v3h-15zM30 24h15v3h-15zM15 27h9v3h-9zM33 27h9v3h-9zM18 30h9v3h-9zM30 30h9v3h-9zM21 33h15v3h-15zM24 36h9v3h-9zM27 39h3v3h-3z"/>
+                <path class="core" fill="transparent" d="M27 24h3v3h-3zM24 27h9v3h-9zM27 30h3v3h-3z"/>
+                <path class="contour" fill="var(--contour-color)" d="M15 12h9v3h-9zM33 12h9v3h-9zM12 15h3v3h-3zM24 15h3v3h-3zM30 15h3v3h-3zM42 15h3v3h-3zM9 18h3v3h-3zM27 18h3v3h-3zM45 18h3v3h-3zM9 21h3v3h-3zM45 21h3v3h-3zM9 24h3v3h-3zM45 24h3v3h-3zM12 27h3v3h-3zM42 27h3v3h-3zM15 30h3v3h-3zM39 30h3v3h-3zM18 33h3v3h-3zM36 33h3v3h-3zM21 36h3v3h-3zM33 36h3v3h-3zM24 39h3v3h-3zM30 39h3v3h-3zM27 42h3v3h-3z"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M27 0h3v3h-3zM12 3h3v3h-3zM42 3h3v3h-3zM0 18h3v3h-3zM54 18h3v3h-3zM3 36h3v3h-3zM51 36h3v3h-3zM27 48h3v3h-3z"/>
+            </svg>
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-block">
+        <h2 class="card__title">Первый код: HTML и CSS</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image card__image_mood_excitement" src="./images/stage-html.png" alt="Закатный город с освещёнными окнами" width="768" height="768" loading="lazy">
+          <span class="card__label" aria-hidden="true">Азарт</span>
+        </div>
+        <div class="card__content">
+          <p class="card__text">Первые теги, первые стили и первая страница, которая открылась в браузере. Сначала кажется, что это просто текст, но очень быстро он превращается в настоящий сайт.</p>
+          <p class="card__text">Тут появился азарт: хотелось поменять ещё один цвет, ещё один отступ и сразу посмотреть, что получится.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Отметить этап как важный">
+            <svg class="like-icon" viewBox="0 0 57 54" aria-hidden="true" focusable="false">
+              <g class="heart">
+                <path class="main-body" fill="transparent" d="M15 15h9v3h-9zM33 15h9v3h-9zM12 18h15v3h-15zM30 18h15v3h-15zM12 21h33v3h-33zM12 24h15v3h-15zM30 24h15v3h-15zM15 27h9v3h-9zM33 27h9v3h-9zM18 30h9v3h-9zM30 30h9v3h-9zM21 33h15v3h-15zM24 36h9v3h-9zM27 39h3v3h-3z"/>
+                <path class="core" fill="transparent" d="M27 24h3v3h-3zM24 27h9v3h-9zM27 30h3v3h-3z"/>
+                <path class="contour" fill="var(--contour-color)" d="M15 12h9v3h-9zM33 12h9v3h-9zM12 15h3v3h-3zM24 15h3v3h-3zM30 15h3v3h-3zM42 15h3v3h-3zM9 18h3v3h-3zM27 18h3v3h-3zM45 18h3v3h-3zM9 21h3v3h-3zM45 21h3v3h-3zM9 24h3v3h-3zM45 24h3v3h-3zM12 27h3v3h-3zM42 27h3v3h-3zM15 30h3v3h-3zM39 30h3v3h-3zM18 33h3v3h-3zM36 33h3v3h-3zM21 36h3v3h-3zM33 36h3v3h-3zM24 39h3v3h-3zM30 39h3v3h-3zM27 42h3v3h-3z"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M27 0h3v3h-3zM12 3h3v3h-3zM42 3h3v3h-3zM0 18h3v3h-3zM54 18h3v3h-3zM3 36h3v3h-3zM51 36h3v3h-3zM27 48h3v3h-3z"/>
+            </svg>
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-block">
+        <h2 class="card__title">Вёрстка. Семантика и лейаут</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image card__image_mood_confusion" src="./images/stage-semantics.png" alt="Деревня на зелёных холмах под ясным небом" width="768" height="768" loading="lazy">
+          <span class="card__label" aria-hidden="true">Растерянность</span>
+        </div>
+        <div class="card__content">
+          <p class="card__text">Нужно было научиться раскладывать страницу по смыслу: шапка, основное содержимое, подвал и аккуратные блоки внутри. Гриды и флексы стали главными инструментами.</p>
+          <p class="card__text">Поначалу легко запутаться в том, кто кого выравнивает. Зато после проекта «Оно тебе надо» всё стало гораздо понятнее.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Отметить этап как важный">
+            <svg class="like-icon" viewBox="0 0 57 54" aria-hidden="true" focusable="false">
+              <g class="heart">
+                <path class="main-body" fill="transparent" d="M15 15h9v3h-9zM33 15h9v3h-9zM12 18h15v3h-15zM30 18h15v3h-15zM12 21h33v3h-33zM12 24h15v3h-15zM30 24h15v3h-15zM15 27h9v3h-9zM33 27h9v3h-9zM18 30h9v3h-9zM30 30h9v3h-9zM21 33h15v3h-15zM24 36h9v3h-9zM27 39h3v3h-3z"/>
+                <path class="core" fill="transparent" d="M27 24h3v3h-3zM24 27h9v3h-9zM27 30h3v3h-3z"/>
+                <path class="contour" fill="var(--contour-color)" d="M15 12h9v3h-9zM33 12h9v3h-9zM12 15h3v3h-3zM24 15h3v3h-3zM30 15h3v3h-3zM42 15h3v3h-3zM9 18h3v3h-3zM27 18h3v3h-3zM45 18h3v3h-3zM9 21h3v3h-3zM45 21h3v3h-3zM9 24h3v3h-3zM45 24h3v3h-3zM12 27h3v3h-3zM42 27h3v3h-3zM15 30h3v3h-3zM39 30h3v3h-3zM18 33h3v3h-3zM36 33h3v3h-3zM21 36h3v3h-3zM33 36h3v3h-3zM24 39h3v3h-3zM30 39h3v3h-3zM27 42h3v3h-3z"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M27 0h3v3h-3zM12 3h3v3h-3zM42 3h3v3h-3zM0 18h3v3h-3zM54 18h3v3h-3zM3 36h3v3h-3zM51 36h3v3h-3zM27 48h3v3h-3z"/>
+            </svg>
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-block">
+        <h2 class="card__title">Вёрстка. Доступность и подходы к организации стилей</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image card__image_mood_attention" src="./images/stage-access.png" alt="Лесная тропа на рассвете под бирюзовым небом" width="768" height="768" loading="lazy">
+          <span class="card__label" aria-hidden="true">Внимательность</span>
+        </div>
+        <div class="card__content">
+          <p class="card__text">Доступность научила смотреть на страницу глазами разных людей: с клавиатуры, со скринридером, при плохом зрении. Состояния :hover и :focus-visible перестали быть мелочью.</p>
+          <p class="card__text">Хорошая вёрстка работает для всех, а не только для того, кто её сделал. Эту мысль я хочу взять с собой надолго.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Отметить этап как важный">
+            <svg class="like-icon" viewBox="0 0 57 54" aria-hidden="true" focusable="false">
+              <g class="heart">
+                <path class="main-body" fill="transparent" d="M15 15h9v3h-9zM33 15h9v3h-9zM12 18h15v3h-15zM30 18h15v3h-15zM12 21h33v3h-33zM12 24h15v3h-15zM30 24h15v3h-15zM15 27h9v3h-9zM33 27h9v3h-9zM18 30h9v3h-9zM30 30h9v3h-9zM21 33h15v3h-15zM24 36h9v3h-9zM27 39h3v3h-3z"/>
+                <path class="core" fill="transparent" d="M27 24h3v3h-3zM24 27h9v3h-9zM27 30h3v3h-3z"/>
+                <path class="contour" fill="var(--contour-color)" d="M15 12h9v3h-9zM33 12h9v3h-9zM12 15h3v3h-3zM24 15h3v3h-3zM30 15h3v3h-3zM42 15h3v3h-3zM9 18h3v3h-3zM27 18h3v3h-3zM45 18h3v3h-3zM9 21h3v3h-3zM45 21h3v3h-3zM9 24h3v3h-3zM45 24h3v3h-3zM12 27h3v3h-3zM42 27h3v3h-3zM15 30h3v3h-3zM39 30h3v3h-3zM18 33h3v3h-3zM36 33h3v3h-3zM21 36h3v3h-3zM33 36h3v3h-3zM24 39h3v3h-3zM30 39h3v3h-3zM27 42h3v3h-3z"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M27 0h3v3h-3zM12 3h3v3h-3zM42 3h3v3h-3zM0 18h3v3h-3zM54 18h3v3h-3zM3 36h3v3h-3zM51 36h3v3h-3zM27 48h3v3h-3z"/>
+            </svg>
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-block">
+        <h2 class="card__title">Вёрстка. Адаптивность и графика</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image card__image_mood_persistence" src="./images/stage-adaptive.png" alt="Звёздное небо над синими горами" width="768" height="768" loading="lazy">
+          <span class="card__label" aria-hidden="true">Упорство</span>
+        </div>
+        <div class="card__content">
+          <p class="card__text">Один и тот же сайт должен выглядеть хорошо и на телефоне, и на большом мониторе. Тёмная и светлая темы, медиазапросы и «резиновая» вёрстка потребовали терпения.</p>
+          <p class="card__text">Было много моментов, когда макет рассыпался на стыке брейкпоинтов. Приходилось возвращаться и всё перепроверять.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Отметить этап как важный">
+            <svg class="like-icon" viewBox="0 0 57 54" aria-hidden="true" focusable="false">
+              <g class="heart">
+                <path class="main-body" fill="transparent" d="M15 15h9v3h-9zM33 15h9v3h-9zM12 18h15v3h-15zM30 18h15v3h-15zM12 21h33v3h-33zM12 24h15v3h-15zM30 24h15v3h-15zM15 27h9v3h-9zM33 27h9v3h-9zM18 30h9v3h-9zM30 30h9v3h-9zM21 33h15v3h-15zM24 36h9v3h-9zM27 39h3v3h-3z"/>
+                <path class="core" fill="transparent" d="M27 24h3v3h-3zM24 27h9v3h-9zM27 30h3v3h-3z"/>
+                <path class="contour" fill="var(--contour-color)" d="M15 12h9v3h-9zM33 12h9v3h-9zM12 15h3v3h-3zM24 15h3v3h-3zM30 15h3v3h-3zM42 15h3v3h-3zM9 18h3v3h-3zM27 18h3v3h-3zM45 18h3v3h-3zM9 21h3v3h-3zM45 21h3v3h-3zM9 24h3v3h-3zM45 24h3v3h-3zM12 27h3v3h-3zM42 27h3v3h-3zM15 30h3v3h-3zM39 30h3v3h-3zM18 33h3v3h-3zM36 33h3v3h-3zM21 36h3v3h-3zM33 36h3v3h-3zM24 39h3v3h-3zM30 39h3v3h-3zM27 42h3v3h-3z"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M27 0h3v3h-3zM12 3h3v3h-3zM42 3h3v3h-3zM0 18h3v3h-3zM54 18h3v3h-3zM3 36h3v3h-3zM51 36h3v3h-3zM27 48h3v3h-3z"/>
+            </svg>
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-block">
+        <h2 class="card__title">Вёрстка. Декорирование, подходы и инструменты</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image card__image_mood_delight" src="./images/stage-decor.png" alt="Неоновое солнце над сеткой в стиле синтвейв" width="768" height="768" loading="lazy">
+          <span class="card__label" aria-hidden="true">Восторг</span>
+        </div>
+        <div class="card__content">
+          <p class="card__text">Градиенты, фильтры, переходы и анимации превратили аккуратные страницы в живые. Даже простая кнопка теперь умеет плавно реагировать на наведение.</p>
+          <p class="card__text">Анимация сердечка в этом проекте — моя любимая часть. Кажется, именно она сильнее всего зацепила.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Отметить этап как важный">
+            <svg class="like-icon" viewBox="0 0 57 54" aria-hidden="true" focusable="false">
+              <g class="heart">
+                <path class="main-body" fill="transparent" d="M15 15h9v3h-9zM33 15h9v3h-9zM12 18h15v3h-15zM30 18h15v3h-15zM12 21h33v3h-33zM12 24h15v3h-15zM30 24h15v3h-15zM15 27h9v3h-9zM33 27h9v3h-9zM18 30h9v3h-9zM30 30h9v3h-9zM21 33h15v3h-15zM24 36h9v3h-9zM27 39h3v3h-3z"/>
+                <path class="core" fill="transparent" d="M27 24h3v3h-3zM24 27h9v3h-9zM27 30h3v3h-3z"/>
+                <path class="contour" fill="var(--contour-color)" d="M15 12h9v3h-9zM33 12h9v3h-9zM12 15h3v3h-3zM24 15h3v3h-3zM30 15h3v3h-3zM42 15h3v3h-3zM9 18h3v3h-3zM27 18h3v3h-3zM45 18h3v3h-3zM9 21h3v3h-3zM45 21h3v3h-3zM9 24h3v3h-3zM45 24h3v3h-3zM12 27h3v3h-3zM42 27h3v3h-3zM15 30h3v3h-3zM39 30h3v3h-3zM18 33h3v3h-3zM36 33h3v3h-3zM21 36h3v3h-3zM33 36h3v3h-3zM24 39h3v3h-3zM30 39h3v3h-3zM27 42h3v3h-3z"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M27 0h3v3h-3zM12 3h3v3h-3zM42 3h3v3h-3zM0 18h3v3h-3zM54 18h3v3h-3zM3 36h3v3h-3zM51 36h3v3h-3zM27 48h3v3h-3z"/>
+            </svg>
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-block">
+        <h2 class="card__title">Основы JavaScript и работа с DOM</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image card__image_mood_doubt" src="./images/stage-js.png" alt="Жёлтые столбцы кода на тёмно-зелёном фоне" width="768" height="768" loading="lazy">
+          <span class="card__label" aria-hidden="true">Сомнение</span>
+        </div>
+        <div class="card__content">
+          <p class="card__text">Страницы перестали быть статичными: появились переменные, функции, условия и обработчики событий. Теперь код не только описывает вид, но и принимает решения.</p>
+          <p class="card__text">Здесь пришлось сомневаться в себе чаще всего. Но каждая решённая задача возвращала уверенность.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Отметить этап как важный">
+            <svg class="like-icon" viewBox="0 0 57 54" aria-hidden="true" focusable="false">
+              <g class="heart">
+                <path class="main-body" fill="transparent" d="M15 15h9v3h-9zM33 15h9v3h-9zM12 18h15v3h-15zM30 18h15v3h-15zM12 21h33v3h-33zM12 24h15v3h-15zM30 24h15v3h-15zM15 27h9v3h-9zM33 27h9v3h-9zM18 30h9v3h-9zM30 30h9v3h-9zM21 33h15v3h-15zM24 36h9v3h-9zM27 39h3v3h-3z"/>
+                <path class="core" fill="transparent" d="M27 24h3v3h-3zM24 27h9v3h-9zM27 30h3v3h-3z"/>
+                <path class="contour" fill="var(--contour-color)" d="M15 12h9v3h-9zM33 12h9v3h-9zM12 15h3v3h-3zM24 15h3v3h-3zM30 15h3v3h-3zM42 15h3v3h-3zM9 18h3v3h-3zM27 18h3v3h-3zM45 18h3v3h-3zM9 21h3v3h-3zM45 21h3v3h-3zM9 24h3v3h-3zM45 24h3v3h-3zM12 27h3v3h-3zM42 27h3v3h-3zM15 30h3v3h-3zM39 30h3v3h-3zM18 33h3v3h-3zM36 33h3v3h-3zM21 36h3v3h-3zM33 36h3v3h-3zM24 39h3v3h-3zM30 39h3v3h-3zM27 42h3v3h-3z"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M27 0h3v3h-3zM12 3h3v3h-3zM42 3h3v3h-3zM0 18h3v3h-3zM54 18h3v3h-3zM3 36h3v3h-3zM51 36h3v3h-3zM27 48h3v3h-3z"/>
+            </svg>
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <article class="card content-block">
+        <h2 class="card__title">Что дальше: Mesto и финальный проект</h2>
+        <div class="card__image-wrapper">
+          <img class="card__image card__image_mood_anticipation" src="./images/stage-next.png" alt="Дорога к горизонту на фоне рассвета" width="768" height="768" loading="lazy">
+          <span class="card__label" aria-hidden="true">Предвкушение</span>
+        </div>
+        <div class="card__content">
+          <p class="card__text">Впереди сборка кода, валидация форм, работа с API и финальный проект. Всё, что было раньше, теперь складывается в цельную картину.</p>
+          <p class="card__text">Дорога ещё длинная, и это радует. Хочется идти дальше и делать сайты, которыми не стыдно поделиться.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Отметить этап как важный">
+            <svg class="like-icon" viewBox="0 0 57 54" aria-hidden="true" focusable="false">
+              <g class="heart">
+                <path class="main-body" fill="transparent" d="M15 15h9v3h-9zM33 15h9v3h-9zM12 18h15v3h-15zM30 18h15v3h-15zM12 21h33v3h-33zM12 24h15v3h-15zM30 24h15v3h-15zM15 27h9v3h-9zM33 27h9v3h-9zM18 30h9v3h-9zM30 30h9v3h-9zM21 33h15v3h-15zM24 36h9v3h-9zM27 39h3v3h-3z"/>
+                <path class="core" fill="transparent" d="M27 24h3v3h-3zM24 27h9v3h-9zM27 30h3v3h-3z"/>
+                <path class="contour" fill="var(--contour-color)" d="M15 12h9v3h-9zM33 12h9v3h-9zM12 15h3v3h-3zM24 15h3v3h-3zM30 15h3v3h-3zM42 15h3v3h-3zM9 18h3v3h-3zM27 18h3v3h-3zM45 18h3v3h-3zM9 21h3v3h-3zM45 21h3v3h-3zM9 24h3v3h-3zM45 24h3v3h-3zM12 27h3v3h-3zM42 27h3v3h-3zM15 30h3v3h-3zM39 30h3v3h-3zM18 33h3v3h-3zM36 33h3v3h-3zM21 36h3v3h-3zM33 36h3v3h-3zM24 39h3v3h-3zM30 39h3v3h-3zM27 42h3v3h-3z"/>
+              </g>
+              <path class="sparks" fill="var(--animation-fill-color)" d="M27 0h3v3h-3zM12 3h3v3h-3zM42 3h3v3h-3zM0 18h3v3h-3zM54 18h3v3h-3zM3 36h3v3h-3zM51 36h3v3h-3zM27 48h3v3h-3z"/>
+            </svg>
+            </button>
+            <button class="card__like-button button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+    <dialog class="dialog" aria-labelledby="dialog-title">
+      <svg class="dialog__image" aria-hidden="true" focusable="false">
+        <use href="./svg/sprite.svg#floppy"></use>
+      </svg>
+      <div class="dialog__body">
+        <h2 class="dialog__title" id="dialog-title">Всё записано</h2>
+        <p class="dialog__text">Этот путь останется с вами: от первого тега до анимированного сердечка. Спасибо, что дошли до этой точки.</p>
+        <button class="dialog__close-button button" type="button">
+          <span class="button__text">ОК</span>
+        </button>
+      </div>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
