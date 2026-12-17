@@ -1,1 +1,50 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+
+:root {
+  /* Шрифты */
+  --font-family-base: 'Inter', Arial, sans-serif;
+  --font-family-accent: 'PressStart2P', 'Courier New', monospace;
+  --font-variation-text: 'wght' 400;
+  --font-variation-title: 'wght' 785;
+  --font-size-text: clamp(1rem, 0.9rem + 0.4vw, 1.25rem);
+  --font-size-title: clamp(1.125rem, 1rem + 0.5vw, 1.5rem);
+  --font-size-heading: clamp(1rem, 0.75rem + 1.2vw, 1.75rem);
+  --font-size-label: clamp(0.625rem, 0.5rem + 0.6vw, 1rem);
+  --font-size-button: clamp(0.75rem, 0.65rem + 0.4vw, 1rem);
+  --line-height-base: 1.3;
+
+  /* Цвета */
+  --color-text: #000;
+  --color-surface: #fff;
+  --color-accent: #ff5a3c;
+  --color-stroke: #fff;
+  --color-overlay: rgb(0 0 0 / 70%);
+  --color-line: #d3d3d3;
+  --color-gradient-start: #e7e7e7;
+  --color-gradient-end: #1a1a1a;
+  --contour-color: #000;
+  --animation-fill-color: #e8281c;
+
+  /* Размеры и отступы */
+  --content-width: clamp(20rem, 12rem + 40vw, 48rem);
+  --spacing-page: clamp(1rem, 0.5rem + 2vw, 2.5rem);
+  --spacing-block: clamp(1rem, 0.5rem + 2vw, 2rem);
+  --spacing-small: clamp(0.5rem, 0.4rem + 0.5vw, 0.75rem);
+  --border-width: 3px;
+  --logo-width: clamp(2.5rem, 2rem + 2vw, 4rem);
+  --heart-width: clamp(2rem, 1.8rem + 0.8vw, 2.5rem);
+
+  /* Фон страницы: сетка из линий поверх градиента с затемнением книзу */
+  --page-background:
+    repeating-linear-gradient(to right, var(--color-line) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, var(--color-line) 0 2px, transparent 2px 4px),
+    linear-gradient(to bottom, var(--color-gradient-start) 0.01%, var(--color-gradient-end));
+}
+
+@media (width <= 375px) {
+  :root {
+    --font-size-button: 0.625rem;
+    --spacing-small: 0.5rem;
+    --border-width: 2px;
+  }
+}

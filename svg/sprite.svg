@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <symbol id="logo" viewBox="0 0 16 9">
+    <path fill="currentColor" d="M4 0h1v1h-1zM3 1h1v1h-1zM2 2h1v1h-1zM1 3h1v1h-1zM0 4h1v1h-1zM1 5h1v1h-1zM2 6h1v1h-1zM3 7h1v1h-1zM4 8h1v1h-1zM9 0h1v1h-1zM9 1h1v1h-1zM8 2h1v1h-1zM8 3h1v1h-1zM7 4h1v1h-1zM7 5h1v1h-1zM6 6h1v1h-1zM6 7h1v1h-1zM6 8h1v1h-1zM11 0h1v1h-1zM12 1h1v1h-1zM13 2h1v1h-1zM14 3h1v1h-1zM15 4h1v1h-1zM14 5h1v1h-1zM13 6h1v1h-1zM12 7h1v1h-1zM11 8h1v1h-1z"/>
+  </symbol>
+  <symbol id="floppy" viewBox="0 0 16 16">
+    <path fill="currentColor" fill-rule="evenodd" d="M0 0h13l3 3v13H0V0Zm4 1v5h8V1H4Zm5 1v3h2V2H9ZM3 9v6h10V9H3Z"/>
+  </symbol>
+</svg>
