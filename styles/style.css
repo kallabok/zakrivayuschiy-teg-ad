@@ -1,16 +1,310 @@
-/* Здесь вы напишете основную часть стилей страницы.
+/* Основные стили страницы.
 
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
-
+Для корректной работы скриптов в HTML нужны классы:
+✦ like-icon — svg-иконка анимированного сердца
+✦ card__like-button — кнопка Like рядом с иконкой
+✦ card__icon-button — кнопка, оборачивающая иконку
+✦ is-liked — состояние лайкнутой иконки (добавляет скрипт)
+✦ button__text — текстовый элемент внутри кнопки
 */
 
 .page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-block);
   min-inline-size: 320px;
   min-block-size: 100dvb;
+  padding: var(--spacing-page);
+  color: var(--color-text);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-text);
+  font-variation-settings: var(--font-variation-text);
+  line-height: var(--line-height-base);
+  background-image: var(--page-background);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+/* Общая резиновая ширина блоков */
+.content-block {
+  inline-size: var(--content-width);
+}
+
+/* Шапка */
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-small) var(--spacing-block);
+  padding: var(--spacing-small) var(--spacing-block);
+  border: var(--border-width) solid var(--color-text);
+  background-color: var(--color-surface);
+}
+
+.header__logo {
+  flex-shrink: 0;
+  inline-size: var(--logo-width);
+  aspect-ratio: 16 / 9;
+  color: var(--color-text);
+}
+
+.header__title {
+  margin-inline-end: auto;
+  font-family: var(--font-family-accent);
+  font-size: var(--font-size-heading);
+  font-weight: 400;
+  line-height: var(--line-height-base);
+}
+
+.header__save-button {
+  flex-shrink: 0;
+}
+
+/* Кнопки */
+.button {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-small);
+  overflow: hidden;
+  padding: var(--spacing-small) var(--spacing-block);
+  border: 2px solid var(--color-text);
+  background-color: var(--color-surface);
+  color: var(--color-surface);
+  font-family: var(--font-family-accent);
+  font-size: var(--font-size-button);
+  line-height: var(--line-height-base);
+  box-shadow: 0 0 0 0 transparent;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+.button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: var(--color-text);
+  transform: translateX(-100%);
+  transition: transform 0.5s ease-in-out;
+}
+
+.button:hover::before {
+  transform: translateX(0);
+}
+
+.button:focus {
+  outline: none;
+}
+
+.button:focus-visible {
+  box-shadow: 2px 2px 0 0 var(--color-accent);
+}
+
+.button__text {
+  position: relative;
+  color: var(--color-surface);
+  mix-blend-mode: difference;
+}
+
+.button__icon {
+  position: relative;
+  flex-shrink: 0;
+  inline-size: 1.5em;
+  block-size: 1.5em;
+  color: var(--color-surface);
+  mix-blend-mode: difference;
+}
+
+/* Карточки */
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-block);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  border: var(--border-width) solid var(--color-text);
+  background-color: var(--color-surface);
+}
+
+.card__title {
+  padding: var(--spacing-small) var(--spacing-block);
+  border-block-end: var(--border-width) solid var(--color-text);
+  font-size: var(--font-size-title);
+  font-variation-settings: var(--font-variation-title);
+  line-height: var(--line-height-base);
+}
+
+.card__image-wrapper {
+  position: relative;
+}
+
+.card__image {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+.card__image_mood_curiosity {
+  filter: grayscale(0.15) contrast(1.1);
+}
+
+.card__image_mood_excitement {
+  filter: saturate(1.4);
+}
+
+.card__image_mood_confusion {
+  filter: hue-rotate(-20deg);
+}
+
+.card__image_mood_attention {
+  filter: sepia(0.35);
+}
+
+.card__image_mood_persistence {
+  filter: brightness(1.15) contrast(1.05);
+}
+
+.card__image_mood_delight {
+  filter: saturate(1.6) hue-rotate(15deg);
+}
+
+.card__image_mood_doubt {
+  filter: contrast(1.25);
+}
+
+.card__image_mood_anticipation {
+  filter: brightness(1.1) saturate(1.2);
+}
+
+.card__label {
+  position: absolute;
+  inset-block-start: var(--spacing-small);
+  inset-inline-end: var(--spacing-small);
+  color: var(--color-surface);
+  font-family: var(--font-family-accent);
+  font-size: var(--font-size-label);
+  line-height: var(--line-height-base);
+  text-shadow:
+    1px 0 var(--color-stroke),
+    -1px 0 var(--color-stroke),
+    0 1px var(--color-stroke),
+    0 -1px var(--color-stroke);
+  text-transform: uppercase;
+  opacity: 0.75;
+  mix-blend-mode: hard-light;
+}
+
+@supports (-webkit-text-stroke: 1px black) or (text-stroke: 1px black) {
+  .card__label {
+    color: transparent;
+    -webkit-text-stroke: 1px var(--color-stroke);
+    text-shadow: none;
+  }
+}
+
+.card__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-block);
+  padding: var(--spacing-block);
+}
+
+.card__actions {
+  display: flex;
+  align-items: stretch;
+  justify-content: flex-end;
+  gap: var(--spacing-small);
+}
+
+.card__icon-button {
+  display: grid;
+  place-items: center;
+  padding: 0 var(--spacing-small);
+  border: 2px solid transparent;
+  background-color: transparent;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.card__icon-button:focus {
+  outline: none;
+}
+
+.card__icon-button:focus-visible {
+  border-color: var(--color-accent);
+}
+
+.like-icon {
+  inline-size: var(--heart-width);
+  block-size: auto;
+  overflow: visible;
+  transform-origin: center;
+}
+
+/* Модальное окно */
+.dialog {
+  display: none;
+  inline-size: min(var(--content-width), calc(100% - 2rem));
+  padding: 0;
+  border: var(--border-width) solid var(--color-text);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.dialog[open] {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+.dialog::backdrop {
+  background-color: var(--color-overlay);
+}
+
+.dialog__image {
+  inline-size: 100%;
+  block-size: 100%;
+  padding: var(--spacing-block);
+  border-inline-end: var(--border-width) solid var(--color-text);
+  color: var(--color-text);
+}
+
+.dialog__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-block);
+  padding: var(--spacing-block);
+}
+
+.dialog__title {
+  font-family: var(--font-family-accent);
+  font-size: var(--font-size-heading);
+  font-weight: 400;
+  line-height: var(--line-height-base);
+}
+
+.dialog__close-button {
+  align-self: flex-end;
+}
+
+@media (width <= 375px) {
+  .dialog[open] {
+    grid-template-columns: 1fr;
+  }
+
+  .dialog__image {
+    inline-size: 6rem;
+    block-size: 6rem;
+    border-inline-end: none;
+  }
 }
